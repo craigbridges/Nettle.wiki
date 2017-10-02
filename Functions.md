@@ -1,5 +1,6 @@
-# Functions
-Functions can take zero or more parameters, which can be a string literal, number, boolean, property or variable. The syntax for using a function is:
+Nettle functions perform tasks and return a result; which can be an object of any type. Functions can take zero or more parameters; a string literal, number, boolean, property or variable. The syntax for using a function is {{@_FunctionName_(_Param1_, _Param2_, ...)}}.
+
+For example:
 
 ```
 {{@Truncate("Hello World!", 5)}}
@@ -11,19 +12,58 @@ Which would generate:
 Hello
 ```
 
-There are various built in functions, these are:
+## Core
+The table below lists all of the core functions in Nettle.
 
-- @FormatDate(Date, Format)
-- @GetDate()
-- @HtmlEncode(Text)
-- @PadLeft(Text, TotalWidth, PaddingChar)
-- @PadRight(Text, TotalWidth, PaddingChar)
-- @Replace(OriginalText, FindText, ReplaceText)
-- @Round(Number, Decimals)
-- @ToInt64(Number)
-- @Truncate(Text, Length)
+| Name       | Description | Parameters    | Returns |
+|:-----------|:------------|:--------------|:--------|
+| Add | Adds two numbers together. | NumberOne (double), NumberTwo (double) | The sum of the two numbers. |
+| Average | Computes the average from a sequence of numeric values. | _Array_ (double) | The average of all numbers. |
+| Count | Counts the number of items in a collection. | Collection (IEnumerable) | The number of items found. |
+| Divide | Divides two numbers. | NumberOne (double), NumberTwo (double) | The value calculated. |
+| FormatDate | Formats a date and time. | Date (DateTime), Format (string) | A string that contains the formatted date. |
+| GetDate | Gets the current date and time. | _None_ | A DateTime object. |
+| HtmlEncode | HTML encodes a string. | Text (string) | The HTML encoded text. |
+| LargestNumber | Gets the largest number of a sequence. | _Array_ (double) | The largest number found. |
+| Multiply | Multiplies two numbers together. | NumberOne (double), NumberTwo (double) | The sum of the two numbers. |
+| PadLeft | Left pads a string with a custom character to the width specified. | Text (string), TotalWidth (int), PaddingChar (string) | The text with padding. |
+| RandomDouble | Generates a random double between a range. | MinValue (double), MaxValue (double) | The random number generated. |
+| RandomInteger | Generates a random integer between a range. | MinValue (int), MaxValue (int) | The random number generated. |
+| Replace | Replaces text in a string with other text. | OriginalText (string), FindText (string), ReplaceText (string) | The updated text. |
+| RightLeft | Right pads a string with a custom character to the width specified. | Text (string), TotalWidth (int), PaddingChar (string) | The text with padding. |
+| Round | Rounds a number to a set number of decimal places. | Number (double), Decimals (int) | A double rounded to the number of decimals specified.
+| SmallestNumber | Gets the smallest number of a sequence. | _Array_ (double) | The smallest number found. |
+| Subtract | Subtracts two numbers from each other. | NumberOne (double), NumberTwo (double) | The sum of the two numbers. |
+| Sum | Computes the sum of a sequence of numeric values. | _Array_ (double) | The sum of the numbers. |
+| ToInt64 | Converts a double to an equivalent 64-bit signed integer. | Number (double) | A 64-bit signed integer |
+| Truncate | Truncates a string to the length specified. | Text (string), Length (int) | The truncated text. |
 
-Custom functions can be created by implementing the IFunction interface (there is also a base class _FunctionBase_ that contains most of the scaffolding code needed). To make new functions available to Nettle, they can either be injected when creating a new compiler instance or registered individually using the compilers _RegisterFunction_ method. For example:
+## Data Extension
+The Nettle.Data extension provides the following functions:
+
+| Name       | Description | Parameters    | Returns |
+|:-----------|:------------|:--------------|:--------|
+| GenerateRandomNumbers | Generates an integer array of random numbers. | Size (int) | An array of random integers. |
+| ReadCsv | Reads a CSV file into a new data grid object. | FilePath (string) | An IDataGrid object containing the CSV data. |
+
+## Web Extension
+The Nettle.Web extension provides the following functions:
+
+| Name       | Description | Parameters    | Returns |
+|:-----------|:------------|:--------------|:--------|
+| HttpGet | Gets a single HTTP resource as a string. | URL (string) | A string representation of the HTTP resource that was returned. |
+
+## NCalc Extension
+The Nettle.NCalc extension provides the following functions:
+
+| Name       | Description | Parameters    | Returns |
+|:-----------|:------------|:--------------|:--------|
+| Evaluate | Evaluates a single mathematical expression. | Expression (string) | The result that was evaluated. |
+
+## Custom Functions
+Custom functions can be created by implementing the IFunction interface (there is also a base class _FunctionBase_ that contains most of the scaffolding code needed). To make new functions available to Nettle, they can either be injected when creating a new compiler instance or registered individually using the compilers _RegisterFunction_ method.
+
+For example:
 
 ```c#
 var userFunction = new GetUserFunction();

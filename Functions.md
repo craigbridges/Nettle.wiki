@@ -46,8 +46,12 @@ The Nettle.Data extension provides the following functions:
 | Name       | Description | Parameters    | Returns |
 |:-----------|:------------|:--------------|:--------|
 | ReadCsv | Reads a CSV file into a new data grid object. | FilePath (string) | An IDataGrid object containing the CSV data. |
+| ReadJson | Reads a JSON file into a new JObject object. | FilePath (string) | An JObject object containing the JSON data. |
 | ReadText | Reads the contents of a text file into a string. | FilePath (string) | A string containing the file contents. |
 | ReadXml | Reads an XML file into a new XML document. | FilePath (string) | An XmlDocument object containing the XML data. |
+| ToCsv | Converts an object to a CSV string. | Object (object) | A string containing the CSV data. |
+| ToJson | Converts an object to a JSON string. | Object (object) | A string containing the JSON data. |
+| ToXml | Converts an object to an XML string. | Object (object) | A string containing the XML data. |
 
 ## Web Extension
 The Nettle.Web extension provides the following functions:

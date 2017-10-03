@@ -20,10 +20,12 @@ The table below lists all of the core functions in Nettle.
 | Add | Adds two numbers together. | NumberOne (double), NumberTwo (double) | The sum of the two numbers. |
 | Average | Computes the average from a sequence of numeric values. | _Array_ (double) | The average of all numbers. |
 | Count | Counts the number of items in a collection. | Collection (IEnumerable) | The number of items found. |
+| Concat | Concatenates a collection of values into a single string. | _Array_ (object) | The concatenated string. |
 | Divide | Divides two numbers. | NumberOne (double), NumberTwo (double) | The value calculated. |
 | FormatDate | Formats a date and time. | Date (DateTime), Format (string) | A string that contains the formatted date. |
 | GetDate | Gets the current date and time. | _None_ | A DateTime object. |
 | HtmlEncode | HTML encodes a string. | Text (string) | The HTML encoded text. |
+| Join | Joins an array of items, using the specified separator between each element. | _Array_ (object) | A string that consists of the elements in value delimited by the separator string. |
 | LargestNumber | Gets the largest number of a sequence. | _Array_ (double) | The largest number found. |
 | Multiply | Multiplies two numbers together. | NumberOne (double), NumberTwo (double) | The sum of the two numbers. |
 | PadLeft | Left pads a string with a custom character to the width specified. | Text (string), TotalWidth (int), PaddingChar (string) | The text with padding. |

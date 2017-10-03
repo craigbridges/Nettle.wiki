@@ -45,7 +45,6 @@ The Nettle.Data extension provides the following functions:
 
 | Name       | Description | Parameters    | Returns |
 |:-----------|:------------|:--------------|:--------|
-| GenerateRandomNumbers | Generates an integer array of random numbers. | Size (int) | An array of random integers. |
 | ReadCsv | Reads a CSV file into a new data grid object. | FilePath (string) | An IDataGrid object containing the CSV data. |
 | ReadText | Reads the contents of a text file into a string. | FilePath (string) | A string containing the file contents. |
 | ReadXml | Reads an XML file into a new XML document. | FilePath (string) | An XmlDocument object containing the XML data. |

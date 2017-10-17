@@ -2,7 +2,7 @@ _For each_ loops are supported with any property or variable that is of type IEn
 
 ```
 {{each $.RoleAssignments}}
-	<p>Role {{RoleName}}</p>
+	<p>Role {{$.RoleName}}</p>
 {{/each}}
 ```
 
@@ -17,10 +17,10 @@ Nested loops are also supported:
 
 ```
 {{each $.Users}}
-	<p>User {{UserName}}</p>
+	<p>User {{$.UserName}}</p>
 
 	{{each $.RoleAssignments}}
-		<p>Role {{RoleName}}</p>
+		<p>Role {{$.RoleName}}</p>
 	{{/each}}
 {{/each}}
 ```

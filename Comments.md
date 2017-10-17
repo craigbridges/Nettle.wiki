@@ -1,4 +1,3 @@
-# Comments
 Comments allow you to annotate the code and are not rendered:
 
 ```

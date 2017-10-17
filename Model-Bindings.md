@@ -1,4 +1,4 @@
-These are essentially the properties contained in the model. A string representation of the properties value will replace the binding place holder. The syntax for using a model binding is:
+Model bindings provide a way of inserting the value of a model property or variable into the content. A string representation of the matched property or variable value will replace the binding code block. The syntax for using a model binding is:
 
 ```
 {{Name}}
@@ -33,7 +33,7 @@ Simon
 ```
 
 ## Indexers
-Model binding paths support indexers (similar to indexers in C#) for variables or properties that are collections. The index value must be a positive integer that is zero or larger. The following example demonstrates using an indexer:
+Model binding paths support indexers (similar to indexers in C#) for variables or properties that are collections. The index value must be a positive integer that is zero or more. The following example demonstrates using an indexer:
 
 ```
 {{$.Names[1]}}

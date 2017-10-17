@@ -1,4 +1,3 @@
-# Model Bindings
 These are essentially the properties contained in the model. A string representation of the properties value will replace the binding place holder. The syntax for using a model binding is:
 
 ```

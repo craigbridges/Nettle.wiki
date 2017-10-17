@@ -1,4 +1,4 @@
-![Alt text](Logo.png "Nettle")
+![Alt text](https://raw.githubusercontent.com/craigbridges/Nettle/master/Logo.png "Nettle")
 
 Nettle is a .**NET** **T**emplating **L**anguage **E**ngine inspired by Handlebars, designed as a lightweight solution to solving various content rendering problems faced in .NET applications. Typical problems Nettle can be used to solve include:
 

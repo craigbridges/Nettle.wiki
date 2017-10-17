@@ -1,4 +1,3 @@
-# Integration
 Integrating with Nettle is simple. Nettle doesn't have any dependencies, so you just need to install a single NuGet package:
 
 ```

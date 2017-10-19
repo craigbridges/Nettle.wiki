@@ -10,3 +10,34 @@ You can add flags to your template to change the way the Nettle rendering engine
 | AutoFormat | Automatically formats the templates output by removing extra line breaks and tabs which exist because of the Nettle code. This could be useful when the template output is intended to be used as plain text. |
 | Minify | Minifies the template output by removing all tabs and line breaks. This overrides the AutoFormat flag. |
 | UseUtc | Ensures date and time is expressed as the Coordinated Universal Time (UTC). |
+
+## Example
+The following example demonstrates the use of the AutoFormat flag:
+
+```
+{{#AutoFormat}}
+
+{{each $.Names}}
+	{{$}}
+{{/each}}
+```
+
+Given an array Names = ["Craig", "John", "Simon"], the code above would produce the following output:
+
+```
+Craig
+John
+Simon
+```
+
+Without AutoFormat, the output would look like this:
+
+```
+
+	Craig
+
+	John
+
+	Simon
+
+```

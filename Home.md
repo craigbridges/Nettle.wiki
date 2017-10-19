@@ -68,13 +68,13 @@ Nested properties are also supported:
 The dollar sign $ can be used to explicitly denote a property. This is useful when properties are referenced outside of bindings (such as a for loop) where the {{ and }} tags are not supported. 
 
 ```
-{{$Name}}
+{{$Name}} or {{$.Name}}
 ```
 
 A single $ can be used to reference the scopes model. This is useful when inside a for loop where the collection is an array of strings.
 
 ```
-{{each $Names}}
+{{each $.Names}}
 	{{$}}
 {{/each}}
 ```
@@ -129,11 +129,12 @@ Nested property paths can also be referenced with variables:
 {{today.Day}}
 ```
 
-In addition to properties and functions, variables can also be assigned a string literal, a number or another variable:
+In addition to properties and functions, variables can also be assigned a string literal, number, boolean or another variable:
 
 ```
 {{var pageTitle = "Nettle"}}
 {{var vatRate = 20.0}}
+{{var displayHeadings = true}}
 {{var heading = pageTitle}}
 ```
 
@@ -142,8 +143,8 @@ In addition to properties and functions, variables can also be assigned a string
 _For each_ loops are supported with any property or variable that is of type IEnumerable. The syntax for using a _for each_ loop is:
 
 ```
-{{each $RoleAssignments}}
-	<p>Role {{RoleName}}</p>
+{{each $.RoleAssignments}}
+	<p>Role {{$.RoleName}}</p>
 {{/each}}
 ```
 
@@ -157,11 +158,11 @@ Which would generate something like:
 Nested loops are also supported:
 
 ```
-{{each $Users}}
-	<p>User {{UserName}}</p>
+{{each $.Users}}
+	<p>User {{$.UserName}}</p>
 
-	{{each $RoleAssignments}}
-		<p>Role {{RoleName}}</p>
+	{{each $.RoleAssignments}}
+		<p>Role {{$.RoleName}}</p>
 	{{/each}}
 {{/each}}
 ```
@@ -171,7 +172,7 @@ Nested loops are also supported:
 _If_ statements are supported with any property or variable that is either of type bool or can be resolved as true or false. The syntax for using an _if_ statement is:
 
 ```
-{{if $Active}}
+{{if $.Active}}
 	<p>Currently Active</p>
 {{/if}}
 ```
@@ -179,10 +180,10 @@ _If_ statements are supported with any property or variable that is either of ty
 Nested _if_ statements are also supported:
 
 ```
-{{if $Active}}
+{{if $.Active}}
 	<p>Currently Active</p>
 	
-	{{if HasProfile}}
+	{{if $.HasProfile}}
 		<p>The user has a profile</p>
 	{{/if}}
 {{/if}}

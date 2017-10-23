@@ -30,6 +30,9 @@ In addition to properties and functions, variables can also be assigned a string
 {{var heading = pageTitle}}
 ```
 
+### Boolean Expressions
+A boolean expression is an expression which evaluates to either true or false. A boolean expression must be wrapped in brackets. Nested expressions are supported through sub-bracketing. See [conditions](https://github.com/craigbridges/Nettle/wiki/Conditions) for more information.
+
 ## Reassigning Variables
 A variable can be reassigned to any other value once it has been declared. The reassigned value type can be different to the original type (such as a string to a boolean). The following example demonstrates reassigning a variable:
 

@@ -20,7 +20,7 @@ Nested property paths can also be referenced with variables:
 {{today.Day}}
 ```
 
-In addition to properties and functions, variables can also be assigned a string literal, number, boolean, boolean expression or another variable:
+In addition to properties and functions, variables can also be assigned a string literal, number, boolean literal, boolean expression or another variable:
 
 ```
 {{var pageTitle = "Nettle"}}

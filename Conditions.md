@@ -1,4 +1,12 @@
-_If_ statements are supported with any property or variable that is either of type bool or can be resolved as true or false. The syntax for using an _if_ statement is:
+Conditional _if_ statements are used to perform different actions based on different conditions. The code within an _if_ block will be only rendered if the condition evaluates to true. The syntax for using an _if_ statement is:
+
+```
+{{if [Condition]}
+	[Body]
+{{/if}}
+```
+
+For example:
 
 ```
 {{if $.Active}}
@@ -17,3 +25,35 @@ Nested _if_ statements are also supported:
 	{{/if}}
 {{/if}}
 ```
+
+## Boolean Expressions
+_If_ statements use boolean expressions to evaluate the condition. A boolean expression is an expression which evaluates to either true or false. Nested expressions are supported through sub-bracketing. An expression can also be assigned to a variable. See [variables](https://github.com/craigbridges/Nettle/wiki/Variables) for more information.
+
+The expression is broken down into one or more conditions joined by operators. A condition can be either a single value that evaluates to true or false, or a comparison of two values. The following operators are supported:
+
+| Operator | Description |
+|:-----------|:------------|
+| == | Equality check. Ensures the values on the left and right side of the condition are equal. |
+| != | Inequality check. Ensures the values on the left and right side of the condition are not equal. |
+| > | Greater than. Ensures the value on the left side of the condition is greater than the value on the right side. |
+| >= | Greater than or equal to. Ensures the value on the left side of the condition is greater than or equal to the value on the right side. |
+| < | Less than. Ensures the value on the left side of the condition is less than the value on the right side. |
+| <= | Less than or equal to. Ensures the value on the left side of the condition is less than or equal to the value on the right side. |
+| & | Logical AND. Ensures the values on the left AND right side of the condition both evaluate to true. |
+| &#124; | Logical OR. Ensures either the left side OR right side of the condition evaluates to true. |
+
+The following example demonstrates a more complex boolean expression:
+
+```
+{{var available = true}}
+{{var number1 = 10}}
+{{var number2 = 15}}
+{{var name1 = "Craig"}}
+{{var name2 = "John"}}
+
+{{if available & (number2 > number1) | (name1 != name2)}}
+	Success
+{{/if}}
+```
+
+In this example, "Success" would be rendered because _available_ is true and _number2_ is greater than _number1_. In this case it doesn't matter that _name1_ is not equal to _name2_ as we have used an _OR_ operator to join the two sub-expressions.

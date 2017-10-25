@@ -20,18 +20,32 @@ Nested property paths can also be referenced with variables:
 {{today.Day}}
 ```
 
-In addition to properties and functions, variables can also be assigned a string literal, number, boolean literal, boolean expression or another variable:
+In addition to properties and functions, variables can also be assigned a string literal, number, boolean literal, boolean expression, key value pair or another variable:
 
 ```
 {{var pageTitle = "Nettle"}}
 {{var vatRate = 20.0}}
 {{var available = true}}
 {{var expression = (vatRate >= 20 & available)}}
+{{var pair = <"Message", $.Message>}}
 {{var heading = pageTitle}}
 ```
 
 ### Boolean Expressions
 A boolean expression is an expression which evaluates to either true or false. A boolean expression must be wrapped in brackets. Nested expressions are supported through sub-bracketing. See [conditions](https://github.com/craigbridges/Nettle/wiki/Conditions) for more information.
+
+### Key Value Pairs
+A key value pair is the equivalent to a .NET KeyValuePair<object, object> type. The key and value types can be any supported Nettle data types (although functions and strings with commas are not currently supported).
+
+The syntax for declaring a key value pair variable is {{var pair = <_Key_, _Value_>}}.
+
+For example:
+
+```
+{{var pair = <"Message", $.Message>}}
+```
+
+The statement above would declare a key value pair variable with the key "Message" and a value that will be resolved to what ever the value of the property _Message_ contains.
 
 ## Reassigning Variables
 A variable can be reassigned to any other value once it has been declared. The reassigned value type can be different to the original type (such as a string to a boolean). The following example demonstrates reassigning a variable:

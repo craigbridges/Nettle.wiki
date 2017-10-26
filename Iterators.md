@@ -25,4 +25,6 @@ Nested loops are also supported:
 {{/each}}
 ```
 
-The body of an each loop can contain any Nettle code or content. Every time an each statement is rendered, the body is given a new model based on the item in the loop. Any unconflicting properties or variables from the parent model are inherited by the new model (unless the DisableModelInheritance flag is set, see [template flags documentation](https://github.com/craigbridges/Nettle/wiki/Template-Flags) for more information).
+The body of an each loop can contain any Nettle code or content. Every time an each statement is rendered, the body is given a new model based on the item in the loop.
+
+All unconflicting properties or variables from the parent model are inherited by the new model (unless the DisableModelInheritance flag is set, see [template flags documentation](https://github.com/craigbridges/Nettle/wiki/Template-Flags) for more information).

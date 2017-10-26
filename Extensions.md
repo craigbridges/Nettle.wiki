@@ -1,0 +1,27 @@
+Nettle extensions increase the pool of functions available (sort of like plugins). Unlike the Nettle core, extensions have dependencies to other packages - this is why they have been separated, to keep Nettle free of dependencies (and to keep the code base free of clutter).
+
+There are two steps to installing an extension:
+
+### Step 1
+Install the NuGet package for the extension required.
+
+### Step 2
+Before getting a Nettle compiler instance, register the extensions resolver with the NettleEngine.RegisterResolvers static method. This will tell Nettle how to resolve the additional functions.
+
+For example, We can register the default resolver (which is automatically registered if not done manually) with the following code:
+
+```c#
+NettleEngine.RegisterResolvers
+(
+	new DefaultNettleResolver()
+);
+
+var compiler = NettleEngine.GetCompiler();
+```
+
+The RegisterResolvers takes a params array of INettleResolver, so any number of resolvers can be registered.
+
+## Custom Extensions
+You can create custom extensions for Nettle. Simply create a new class library project, install the Nettle NuGet package and create one or more custom functions. Then just create a new resolver that implements INettleResolver. 
+
+If you create a class that inherits DefaultNettleResolver, this code will automatically register all functions that can be resolved in the same assembly (the functions that can be automatically resolved are those that contain parameterless constructors - if you want to register functions with constructors that take parameters, you will need to register these manually).

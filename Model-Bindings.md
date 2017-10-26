@@ -4,7 +4,7 @@ Model bindings provide a way of inserting the value of a model property or varia
 {{Name}}
 ```
 
-Nested properties are also supported:
+Nested model binding paths are also supported:
 
 ```
 {{User.Identity.Name}}

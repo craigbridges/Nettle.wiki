@@ -24,7 +24,7 @@ A single $ can be used to reference the scopes model. This is useful when inside
 {{/each}}
 ```
 
-Which would generate something like:
+The $ symbol becomes the value of each item as the loop progresses. The code above would generate something like:
 
 ```
 Craig

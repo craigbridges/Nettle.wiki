@@ -46,7 +46,7 @@ The Nettle.Data extension provides the following functions:
 | Name       | Description | Parameters    | Returns |
 |:-----------|:------------|:--------------|:--------|
 | ExecuteQuery | Executes an SQL query against a database. | ConnectionName (string), SQL (string) | An IDataGrid containing the results of the query. |
-| ExecuteStoredProcedure | Executes a stored procedure in a database. | ConnectionName (string), ProcedureName (string), array of parameter values (key value pair) | An IDataGrid containing the results of the stored procedure. |
+| ExecuteStoredProcedure | Executes a stored procedure in a database. | ConnectionName (string), ProcedureName (string), An array of parameter values (key value pair) | An IDataGrid containing the results of the stored procedure. |
 | ReadCsv | Reads a CSV file into a new data grid object. | FilePath (string) | An IDataGrid object containing the CSV data. |
 | ReadJson | Reads a JSON file into a new JObject object. | FilePath (string) | An JObject object containing the JSON data. |
 | ReadText | Reads the contents of a text file into a string. | FilePath (string) | A string containing the file contents. |

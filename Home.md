@@ -65,27 +65,7 @@ Nested properties are also supported:
 {{User.Identity.Name}}
 ```
 
-The dollar sign $ can be used to explicitly denote a property. This is useful when properties are referenced outside of bindings (such as a for loop) where the {{ and }} tags are not supported. 
-
-```
-{{$Name}} or {{$.Name}}
-```
-
-A single $ can be used to reference the scopes model. This is useful when inside a for loop where the collection is an array of strings.
-
-```
-{{each $.Names}}
-	{{$}}
-{{/each}}
-```
-
-Which would generate something like:
-
-```
-Craig
-John
-Simon
-```
+For more information, see the [model bindings documentation](https://github.com/craigbridges/Nettle/wiki/Model-Bindings).
 
 ### Functions
 
@@ -110,33 +90,18 @@ For more information, see the [functions documentation](https://github.com/craig
 The value of a property or the result of a function can be assigned to a variable. This gets added to the model and can then be used further down the template. The syntax for creating a variable declaration and assignment is:
 
 ```
-{{var truncatedText = @Truncate("Here is some text to truncate.", 10)}}
+{{var message = "Hello World"}}
 
-{{truncatedText}}
+{{message}}
 ```
 
 Which would generate:
 
 ```
-Here is so
+Hello World
 ```
 
-Nested property paths can also be referenced with variables:
-
-```
-{{var today = GetDate()}}
-
-{{today.Day}}
-```
-
-In addition to properties and functions, variables can also be assigned a string literal, number, boolean or another variable:
-
-```
-{{var pageTitle = "Nettle"}}
-{{var vatRate = 20.0}}
-{{var displayHeadings = true}}
-{{var heading = pageTitle}}
-```
+For more information, see the [variables documentation](https://github.com/craigbridges/Nettle/wiki/Variables).
 
 ### Iterators
 
@@ -155,17 +120,7 @@ Which would generate something like:
 <p>Role Customer<p>
 ```
 
-Nested loops are also supported:
-
-```
-{{each $.Users}}
-	<p>User {{$.UserName}}</p>
-
-	{{each $.RoleAssignments}}
-		<p>Role {{$.RoleName}}</p>
-	{{/each}}
-{{/each}}
-```
+For more information, see the [iterators documentation](https://github.com/craigbridges/Nettle/wiki/Iterators).
 
 ### Conditions
 
@@ -177,44 +132,16 @@ _If_ statements are supported with any property or variable that is either of ty
 {{/if}}
 ```
 
-Nested _if_ statements are also supported:
-
-```
-{{if $.Active}}
-	<p>Currently Active</p>
-	
-	{{if $.HasProfile}}
-		<p>The user has a profile</p>
-	{{/if}}
-{{/if}}
-```
+For more information, see the [conditions documentation](https://github.com/craigbridges/Nettle/wiki/Conditions).
 
 ### Partials
 
-Nettle supports partial rendering with registered templates. A template can be registered as follows:
-
-```c#
-var partialContent = @"Partial content...";
-var compiler = NettleEngine.GetCompiler();
-
-// NOTE: Partial names must be alphanumeric and cannot contain spaces.
-compiler.RegisterTemplate("SamplePartial", partialContent);
-```
-
-Template views contained in a directory can be automatically registered as follows:
-
-```c#
-var compiler = NettleEngine.GetCompiler();
-
-compiler.AutoRegisterViews("../Templates");
-```
-
-A template view must use the file extension _.nettle_ and the filename is used as the registered template name, therefore it must be alphanumeric and cannot contain spaces.
-
-The syntax for rendering a partial is:
+Nettle supports partial rendering with registered templates. The syntax for rendering a partial is:
 
 ```
 {{> PartialName Model}}
 ```
 
 The model is optional and if left empty, the current templates model is used instead. The model can be any value assignable to a variable, including a variable reference.
+
+For more information, see the [partials documentation](https://github.com/craigbridges/Nettle/wiki/Partials).

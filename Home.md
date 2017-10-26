@@ -53,13 +53,13 @@ Welcome John Smith
 The Nettle templating language is simple, there are just six core concepts to learn:
 
 ### Model Bindings
-These are essentially the properties contained in the model. A string representation of the properties value will replace the binding place holder. The syntax for using a model binding is:
+Model bindings provide a way of inserting the value of a model property or variable into the content. A string representation of the matched property or variable value will replace the binding code block. The syntax for using a model binding is:
 
 ```
 {{Name}}
 ```
 
-Nested properties are also supported:
+Nested model binding paths are also supported:
 
 ```
 {{User.Identity.Name}}

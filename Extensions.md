@@ -13,7 +13,7 @@ For example, We can register the default resolver (which is automatically regist
 ```c#
 NettleEngine.RegisterResolvers
 (
-	new DefaultNettleResolver()
+    new DefaultNettleResolver()
 );
 
 var compiler = NettleEngine.GetCompiler();
@@ -28,3 +28,30 @@ If you create a class that inherits DefaultNettleResolver, this code will automa
 
 ## Nettle.Data
 This extension provides various data reading and formatting functions. The aim of this extension was to allow data to be queried from a database or file and rendered. An example requirement might be a custom report or data export (in CSV format). See the [functions documentation](https://github.com/craigbridges/Nettle/wiki/Functions) for a full list of functions this extension provides.
+
+The ExecuteQuery and ExecuteStoredProcedure functions require a database connection to be registered. The example below demonstrates how to register an SQL Server Database connection with the data resolver.
+
+```c#
+var dataResolver = new NettleDataResolver();
+
+var connectionString = ConfigurationManager.AppSettings
+[
+    "DatabaseConnectionString"
+];
+
+dataResolver.ConnectionRepository.AddConnection
+(
+    new SqlClientConnection
+    (
+        "Demo",
+        connectionString
+    )
+);
+
+NettleEngine.RegisterResolvers
+(
+    dataResolver
+);
+```
+
+The code above uses the SqlClientConnection class, which is an SQL Server implementation for the IDbConnection interface (note: this also uses an SQL Server implementation of the IDbAdapter interface, which is needed for the database connection to talk to the database).

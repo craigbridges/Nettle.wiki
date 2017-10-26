@@ -25,3 +25,6 @@ The RegisterResolvers takes a params array of INettleResolver, so any number of 
 You can create custom extensions for Nettle. Simply create a new class library project, install the Nettle NuGet package and create one or more custom functions. Then just create a new resolver that implements INettleResolver. 
 
 If you create a class that inherits DefaultNettleResolver, this code will automatically register all functions that can be resolved in the same assembly (the functions that can be automatically resolved are those that contain parameterless constructors - if you want to register functions with constructors that take parameters, you will need to register these manually).
+
+## Nettle.Data
+This extension provides various data reading and formatting functions. The aim of this extension was to allow data to be queried from a database or file and rendered. An example requirement might be a custom report or data export (in CSV format). See the [functions documentation](https://github.com/craigbridges/Nettle/wiki/Functions) for a full list of functions this extension provides.

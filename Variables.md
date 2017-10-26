@@ -35,9 +35,7 @@ In addition to properties and functions, variables can also be assigned a string
 A boolean expression is an expression which evaluates to either true or false. A boolean expression must be wrapped in brackets. Nested expressions are supported through sub-bracketing. See [conditions](https://github.com/craigbridges/Nettle/wiki/Conditions) for more information.
 
 ### Key Value Pairs
-A key value pair is the equivalent to a .NET [KeyValuePair<object, object>](https://msdn.microsoft.com/en-us/library/5tbh8a42(v=vs.110).aspx) type. The key and value types can be any supported Nettle data types (although functions and strings with commas are not currently supported).
-
-The syntax for declaring a key value pair variable is {{var pair = <_Key_, _Value_>}}.
+A key value pair is the equivalent to a .NET [KeyValuePair<object, object>](https://msdn.microsoft.com/en-us/library/5tbh8a42(v=vs.110).aspx) type. The key and value types can be any supported Nettle data types. The syntax for declaring a key value pair variable is {{var pair = <_Key_, _Value_>}}.
 
 For example:
 

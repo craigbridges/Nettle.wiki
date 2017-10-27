@@ -23,6 +23,7 @@ The table below lists all of the core functions in Nettle.
 | Concat | Concatenates a collection of values into a single string. | _Array_ (object) | The concatenated string. |
 | Divide | Divides two numbers. | NumberOne (double), NumberTwo (double) | The value calculated. |
 | FormatDate | Formats a date and time. | Date (DateTime), Format (string) | A string that contains the formatted date. |
+| FormatString | Converts the value of objects to strings based on the formats specified and inserts them into another string. | Format (string), _Array_ (object) | A copy of format in which the format items have been replaced by the string representations of the corresponding arguments. |
 | GetDate | Gets the current date and time. | _None_ | A DateTime object. |
 | HtmlEncode | HTML encodes a string. | Text (string) | The HTML encoded text. |
 | Join | Joins an array of items, using the specified separator between each element. | _Array_ (object) | A string that consists of the elements in value delimited by the separator string. |
@@ -67,7 +68,7 @@ The Nettle.NCalc extension provides the following functions:
 
 | Name       | Description | Parameters    | Returns |
 |:-----------|:------------|:--------------|:--------|
-| Evaluate | Evaluates a single mathematical expression. | Expression (string) | The result that was evaluated. |
+| Evaluate | Evaluates a single mathematical expression. Expressions support {0} placeholders that work in the same way as FormatString. Each additional parameter is merged into the expression before it is evaluated. | Expression (string), _Array_ (object) | The result that was evaluated. |
 
 ## Custom Functions
 Custom functions can be created by implementing the IFunction interface (there is also a base class _FunctionBase_ that contains most of the scaffolding code needed). To make new functions available to Nettle, they can either be injected when creating a new compiler instance or registered individually using the compilers _RegisterFunction_ method.

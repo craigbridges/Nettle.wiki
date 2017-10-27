@@ -109,15 +109,15 @@ _For each_ loops are supported with any property or variable that is of type IEn
 
 ```
 {{each $.RoleAssignments}}
-	<p>Role {{$.RoleName}}</p>
+	Role: {{$.RoleName}}
 {{/each}}
 ```
 
 Which would generate something like:
 
 ```
-<p>Role Admin<p>
-<p>Role Customer<p>
+Role: Admin
+Role: Customer
 ```
 
 For more information, see the [iterators documentation](https://github.com/craigbridges/Nettle/wiki/Iterators).
@@ -128,7 +128,7 @@ _If_ statements are supported with any property or variable that is either of ty
 
 ```
 {{if $.Active}}
-	<p>Currently Active</p>
+	Currently Active
 {{/if}}
 ```
 

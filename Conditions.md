@@ -57,3 +57,18 @@ The following example demonstrates a more complex boolean expression:
 ```
 
 In this example, "Success" would be rendered because _available_ is true and _number2_ is greater than _number1_. In this case it doesn't matter that _name1_ is not equal to _name2_ as we have used an _OR_ operator to join the two sub-expressions.
+
+## Conditional Bindings
+The conditional binding block returns one of two values depending on the value of a Boolean expression. The syntax for using a conditional binding is {{=(_Condition_) ? _TrueValue_ : _FalseValue_}} where _Condition_ is a Boolean expression and _TrueValue_ or _FalseValue_ can be any Nettle data type.
+
+For example:
+
+```
+{{= ($.Active & $.LoginCount > 0) ? "Welcome back" : "Welcome first time user" }}
+```
+
+Which (assuming Active is true and LoginCount is 0) would generate the output:
+
+```
+Welcome first time user
+```

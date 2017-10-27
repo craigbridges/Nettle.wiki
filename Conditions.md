@@ -64,11 +64,15 @@ The conditional binding block returns one of two values depending on the value o
 For example:
 
 ```
-{{= ($.Active & $.LoginCount > 0) ? "Welcome back" : "Welcome first time user" }}
+{{= ($.LoginCount > 0) ? "Welcome back" : "Welcome first time user" }}
 ```
 
-Which (assuming Active is true and LoginCount is 0) would generate the output:
+Which (assuming LoginCount is 0) would generate the output:
 
 ```
 Welcome first time user
 ```
+
+The condition must evaluate to true or false. If condition is true, _TrueValue_ is evaluated and becomes the result. If condition is false, _FalseValue_ is evaluated and becomes the result. Only one of the two expressions is evaluated.
+
+The conditional binding is similar to the C# [conditional operator](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/conditional-operator).

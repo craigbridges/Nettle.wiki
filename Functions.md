@@ -93,3 +93,47 @@ compiler.RegisterFunction(userFunction);
 compiler.RegisterFunction(addressFunction);
 
 ```
+
+### Custom Function Example
+The following example builds on the FunctionBase class to implement a function that removes all 'a' characters from a string.
+
+```c#
+public sealed class TruncateFunction : FunctionBase
+{
+    public TruncateFunction() 
+        : base()
+    {
+        DefineRequiredParameter
+        (
+            "Text",
+            "The text to replace",
+            typeof(string)
+        );
+    }
+
+    public override string Description
+    {
+        get
+        {
+            return "Removes all instances of the character 'a' from a string.";
+        }
+    }
+
+    protected override object GenerateOutput
+        (
+            TemplateContext context,
+            params object[] parameterValues
+        )
+    {
+        Validate.IsNotNull(context);
+
+        var text = GetParameterValue<string>
+        (
+            "Text",
+            parameterValues
+        );
+
+        return text.Replace("a", String.Empty);
+    }
+}
+```

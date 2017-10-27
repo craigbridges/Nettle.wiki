@@ -33,12 +33,16 @@ The table below lists all of the core functions in Nettle.
 | RandomDouble | Generates a random double between a range. | MinValue (double), MaxValue (double) | The random number generated. |
 | RandomInteger | Generates a random integer between a range. | MinValue (int), MaxValue (int) | The random number generated. |
 | Replace | Replaces text in a string with other text. | OriginalText (string), FindText (string), ReplaceText (string) | The updated text. |
+| Reverse | Reverses the order of a string. | Text (string) | The reversed text. |
 | RightLeft | Right pads a string with a custom character to the width specified. | Text (string), TotalWidth (int), PaddingChar (string) | The text with padding. |
 | Round | Rounds a number to a set number of decimal places. | Number (double), Decimals (int) | A double rounded to the number of decimals specified.
 | SmallestNumber | Gets the smallest number of a sequence. | _Array_ (double) | The smallest number found. |
 | Subtract | Subtracts two numbers from each other. | NumberOne (double), NumberTwo (double) | The sum of the two numbers. |
 | Sum | Computes the sum of a sequence of numeric values. | _Array_ (double) | The sum of the numbers. |
 | ToInt64 | Converts a double to an equivalent 64-bit signed integer. | Number (double) | A 64-bit signed integer |
+| ToUpper | Converts a string to upper case. | Text (string) | The converted string. |
+| ToLower | Converts a string to lower case. | Text (string) | The converted string. |
+| ToTitleCase | Converts a string to title case. | Text (string) | The converted string. |
 | Truncate | Truncates a string to the length specified. | Text (string), Length (int) | The truncated text. |
 
 ## Data Extension

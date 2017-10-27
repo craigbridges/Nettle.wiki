@@ -61,3 +61,16 @@ NettleEngine.RegisterResolvers
 ```
 
 The code above uses the SqlClientConnection class, which is an SQL Server implementation for the IDbConnection interface (note: this also uses an SQL Server implementation of the IDbAdapter interface, which is needed for the database connection to talk to the database).
+
+## Nettle.NCalc
+To install the NuGet package:
+
+```
+Install-Package Nettle.NCalc
+```
+
+This extension provides a direct integration with the open source [NCalc](https://github.com/sheetsync/NCalc) mathematical expressions evaluator engine.
+
+NCalc is a mathematical expressions evaluator in .NET. NCalc can parse any expression and evaluate the result, including static or dynamic parameters and custom functions.
+
+The extension provides a single function Evaluate, which takes at least one parameter (expression, which is a string). Any additional parameter values will be merged into the expression using the static String.Format method. The function returns an object, which is either a number or Boolean.

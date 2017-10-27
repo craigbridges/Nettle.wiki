@@ -95,12 +95,12 @@ compiler.RegisterFunction(addressFunction);
 ```
 
 ### Custom Function Example
-The following example builds on the FunctionBase class to implement a function that removes all 'a' characters from a string.
+The following example builds on the FunctionBase class to implement a function that removes all the 'a' characters from a string.
 
 ```c#
-public sealed class TruncateFunction : FunctionBase
+public sealed class RemoveAFunction : FunctionBase
 {
-    public TruncateFunction() 
+    public RemoveAFunction() 
         : base()
     {
         DefineRequiredParameter
@@ -137,3 +137,5 @@ public sealed class TruncateFunction : FunctionBase
     }
 }
 ```
+
+In reality, this isn't a very useful function, but it demonstrates how easy it is to create a custom function. To register the function above, we could either call the Nettle compilers RegisterFunction method or create a custom resolver that is registered using the static NettleEngine.RegisterResolvers method.

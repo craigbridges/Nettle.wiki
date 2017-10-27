@@ -10,7 +10,7 @@ For example:
 
 ```
 {{if $.Active}}
-	<p>Currently Active</p>
+	Currently Active
 {{/if}}
 ```
 
@@ -21,13 +21,13 @@ Nested _if_ statements are also supported:
 	<p>Currently Active</p>
 	
 	{{if $.HasProfile}}
-		<p>The user has a profile</p>
+		The user has a profile
 	{{/if}}
 {{/if}}
 ```
 
 ## Boolean Expressions
-_If_ statements use boolean expressions to evaluate the condition. A boolean expression is an expression which evaluates to either true or false. Nested expressions are supported through sub-bracketing. An expression can also be assigned to a variable. See [variables](https://github.com/craigbridges/Nettle/wiki/Variables) for more information.
+_If_ statements use Boolean expressions to evaluate the condition. A Boolean expression is an expression which evaluates to either true or false. Nested expressions are supported through sub-bracketing. An expression can also be assigned to a variable. See [variables](https://github.com/craigbridges/Nettle/wiki/Variables) for more information.
 
 The expression is broken down into one or more conditions joined by operators. A condition can be either a single value that evaluates to true or false, or a comparison of two values. The following operators are supported:
 
@@ -42,7 +42,7 @@ The expression is broken down into one or more conditions joined by operators. A
 | & | Logical AND. Ensures the values on the left AND right side of the condition both evaluate to true. |
 | &#124; | Logical OR. Ensures either the left side OR right side of the condition evaluates to true. |
 
-The following example demonstrates a more complex boolean expression:
+The following example demonstrates a more complex Boolean expression:
 
 ```
 {{var available = true}}

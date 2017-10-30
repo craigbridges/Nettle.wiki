@@ -65,7 +65,12 @@ The Nettle.Web extension provides the following functions:
 
 | Name       | Description | Parameters    | Returns |
 |:-----------|:------------|:--------------|:--------|
-| HttpGet | Gets a single HTTP resource as a string. | URL (string) | A string representation of the HTTP resource that was returned. |
+| HttpGet | Gets a single HTTP resource as a string. | URL (string), Headers (optional array of key value pair) | A string representation of the HTTP resource that was returned. |
+| HttpGetAsJson | Gets a single HTTP resource as a JSON object. | URL (string), Headers (optional array of key value pair) | A JSON object that represents the response. |
+| HttpGetAsXml | Gets a single HTTP resource as an XML document. | URL (string), Headers (optional array of key value pair) | An XML document that represents the response. |
+| HttpPost | Posts a single HTTP resource to a URL. | URL (string), Body (string - optional), Headers (optional array of key value pair) | A string representation of the HTTP response that was returned. |
+| HttpPostForJson | Posts a single HTTP resource to a URL. | URL (string), Body (string - optional), Headers (optional array of key value pair) | A JSON object representing the HTTP response that was returned. |
+| HttpPostForXml | Posts a single HTTP resource to a URL. | URL (string), Body (string - optional), Headers (optional array of key value pair) | An XML document representing the HTTP response that was returned. |
 
 ## NCalc Extension
 The Nettle.NCalc extension provides the following functions:
@@ -73,6 +78,9 @@ The Nettle.NCalc extension provides the following functions:
 | Name       | Description | Parameters    | Returns |
 |:-----------|:------------|:--------------|:--------|
 | Evaluate | Evaluates a single mathematical expression. Expressions support {0} placeholders that work in the same way as FormatString. Each additional parameter is merged into the expression before it is evaluated. | Expression (string), _Array_ (object) | The result that was evaluated. |
+
+## Disabling Functions
+By default, all functions are enabled. If you want to disable one or more functions so they are not available to the compiler, you can do so using the compilers _DisableFunction(string functionName)_ method.
 
 ## Custom Functions
 Custom functions can be created by implementing the IFunction interface (there is also a base class _FunctionBase_ that contains most of the scaffolding code needed). To make new functions available to Nettle, they can either be injected when creating a new compiler instance or registered individually using the compilers _RegisterFunction_ method.

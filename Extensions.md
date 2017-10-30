@@ -62,6 +62,15 @@ NettleEngine.RegisterResolvers
 
 The code above uses the SqlClientConnection class, which is an SQL Server implementation for the IDbConnection interface (note: this also uses an SQL Server implementation of the IDbAdapter interface, which is needed for the database connection to talk to the database).
 
+## Nettle.Web
+To install the NuGet package:
+
+```
+Install-Package Nettle.Web
+```
+
+This extension provides various functions for working with the web, such as getting a HTTP resource or posting to a resource. This can be useful if you want to render the results of a Web API request or just insert the contents of a HTTP resource.
+
 ## Nettle.NCalc
 To install the NuGet package:
 

@@ -51,7 +51,7 @@ The following example demonstrates the use of the DebugMode flag:
 {{#AutoFormat}}
 
 {{var test = "Test"}}
-{{var expression = (1==1 & 1>0)}}
+{{var expression = (1 == 1 & 1 > 0)}}
 {{var func = @Truncate("Hello", 3)}}
 ```
 
@@ -61,7 +61,7 @@ The code above would produce something similar to the following:
 Debug Information
 -----------------
 
-Render Time: 0 milliseconds
+Render Time: 1 milliseconds
 
 Properties
 ----------
@@ -74,6 +74,6 @@ Variables
 ---------
 
 test: Test
-expression: 1==1 & 1>0
+expression: 1 == 1 & 1 > 0
 func: Hel
 ```

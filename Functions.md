@@ -80,7 +80,7 @@ The Nettle.NCalc extension provides the following functions:
 | Evaluate | Evaluates a single mathematical expression. Expressions support {0} placeholders that work in the same way as FormatString. Each additional parameter is merged into the expression before it is evaluated. | Expression (string), _Array_ (object) | The result that was evaluated. |
 
 ## Disabling Functions
-By default, all functions are enabled. If you want to disable one or more functions, you can do so using the compilers _DisableFunction(string functionName)_ method.
+By default, all functions are enabled. If you want to disable one or more functions, you can do so using the compilers _DisableFunction(string functionName)_ method. There is also a _DisableAllFunctions()_ method if you don't want to allow any functions to be used.
 
 ## Custom Functions
 Custom functions can be created by implementing the IFunction interface (there is also a base class _FunctionBase_ that contains most of the scaffolding code needed). To make new functions available to Nettle, they can either be injected when creating a new compiler instance or registered individually using the compilers _RegisterFunction_ method.

@@ -44,3 +44,12 @@ Which given an array _Names = ["Craig", "John", "Simon"]_ would produce the foll
 ```
 John
 ```
+
+Variables can also be used as index values as long as they resolve to a positive number.
+
+For example:
+
+```
+{{var index = 1}}
+{{$.Names[index]}}
+```

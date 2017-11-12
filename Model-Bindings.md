@@ -51,5 +51,6 @@ For example:
 
 ```
 {{var index = 1}}
+
 {{$.Names[index]}}
 ```

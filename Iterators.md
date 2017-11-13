@@ -45,8 +45,6 @@ The while loop loops through a block of code as long as a specified condition is
 ### Example
 In the following example, the code in the loop will run, over and over again, as long as a variable (counter) is less than 10:
 
-### Example
-
 ```
 {{var counter = 1}}
 

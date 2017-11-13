@@ -38,7 +38,7 @@ The while loop loops through a block of code as long as a specified condition is
 ### Syntax
 ```
 {{while condition}}
-    code block to be executed
+	code block to be executed
 {{/while}}
 ```
 
@@ -51,8 +51,8 @@ In the following example, the code in the loop will run, over and over again, as
 {{var counter = 1}}
 
 {{while counter < 10}}
-    Counter: {{counter}}
-    {{counter++}}
+	Counter: {{counter}}
+	{{counter++}}
 {{/while}}
 ```
 

@@ -18,12 +18,80 @@ Nested _if_ statements are also supported:
 
 ```
 {{if $.Active}}
-	<p>Currently Active</p>
+	Currently Active
 	
 	{{if $.HasProfile}}
 		The user has a profile
 	{{/if}}
 {{/if}}
+```
+
+## The else Statement
+Use the **else** statement to specify a block of code to be executed if the condition is false.
+
+### Syntax
+
+```
+{{if condition}}
+	block of code to be executed if the condition is true
+{{else}}
+	block of code to be executed if the condition is false
+{{/if}
+```
+
+### Example
+If the hour is less than 18, create a "Good day" greeting, otherwise "Good evening":
+
+```
+{{var hour = 10}}
+
+{{if hour < 18}}
+	Good day
+{{else}}
+	Good evening
+{{/if}}
+```
+
+The result of greeting will be:
+
+```
+Good day
+```
+
+## The else if Statement
+Use the **else if** statement to specify a new condition if the first condition is false.
+
+### Syntax
+
+```
+{{if condition1}}
+	block of code to be executed if condition1 is true
+{{else if condition2}}
+	block of code to be executed if the condition1 is false and condition2 is true
+{{else}}
+	block of code to be executed if the condition1 is false and condition2 is false
+{{/if}}
+```
+
+### Example
+If time is less than 10:00, create a "Good morning" greeting, if not, but time is less than 20:00, create a "Good day" greeting, otherwise a "Good evening":
+
+```
+{{var time = 10}}
+
+{{if time < 10}}
+	Good morning
+{{else if time < 18}}
+	Good day
+{{else}}
+	Good evening
+{{/if}}
+```
+
+The result of greeting will be:
+
+```
+Good day
 ```
 
 ## Boolean Expressions

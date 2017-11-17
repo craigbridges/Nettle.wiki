@@ -1,8 +1,8 @@
 Conditional _if_ statements are used to perform different actions based on different conditions. The code within an _if_ block will be only rendered if the condition evaluates to true. The syntax for using an _if_ statement is:
 
 ```
-{{if [Condition]}
-	[Body]
+{{if condition}
+	block of code to be executed if the condition is true
 {{/if}}
 ```
 

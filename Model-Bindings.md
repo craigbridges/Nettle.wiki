@@ -54,3 +54,13 @@ For example:
 
 {{$.Names[index]}}
 ```
+
+Nested indexers are also supported.
+
+For example:
+
+```
+{{$.Names[1].Length}}
+```
+
+Which would return the result **4**.

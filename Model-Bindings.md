@@ -63,4 +63,4 @@ For example:
 {{$.Names[1].Length}}
 ```
 
-Which would return the result **4**.
+Which would return the result 4.

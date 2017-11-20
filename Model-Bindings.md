@@ -64,3 +64,14 @@ For example:
 ```
 
 Which would return the result 4.
+
+### Chained Indexers
+If the indexed value returned is also a collection, you can append another indexer to the end of the first to create a chain. Any number of chained indexers are allowed as long as each subsequent return value is a collection.
+
+For example:
+
+```
+{{$.Names[0][0]}}
+```
+
+Which would return the result 'C', as "Craig" is the first item in the array and 'C' is the first character in the string "Craig".

@@ -25,6 +25,7 @@ The table below lists all of the core functions in Nettle.
 | FormatDate | Formats a date and time. | Date (DateTime), Format (string) | A string that contains the formatted date. |
 | FormatString | Converts the value of objects to strings based on the formats specified and inserts them into another string. | Format (string), _Array_ (object) | A copy of format in which the format items have been replaced by the string representations of the corresponding arguments. |
 | GetDate | Gets the current date and time. | _None_ | A DateTime object. |
+| ToLocalTime | Converts the value of a date to local time. | Date (DateTime) | A DateTime object. |
 | HtmlEncode | HTML encodes a string. | Text (string) | The HTML encoded text. |
 | Join | Joins an array of items, using the specified separator between each element. | _Array_ (object) | A string that consists of the elements in value delimited by the separator string. |
 | LargestNumber | Gets the largest number of a sequence. | _Array_ (double) | The largest number found. |
@@ -39,7 +40,21 @@ The table below lists all of the core functions in Nettle.
 | SmallestNumber | Gets the smallest number of a sequence. | _Array_ (double) | The smallest number found. |
 | Subtract | Subtracts two numbers from each other. | NumberOne (double), NumberTwo (double) | The sum of the two numbers. |
 | Sum | Computes the sum of a sequence of numeric values. | _Array_ (double) | The sum of the numbers. |
-| ToInt64 | Converts a double to an equivalent 64-bit signed integer. | Number (double) | A 64-bit signed integer |
+
+
+| FromBase64String | Converts a base-64 encoded string to a byte array. | Data (string) | A byte array. |
+| ToBase64 | Converts a byte array to a base-64 string. | Data (byte[]) | A base-64 encoded string. |
+| ToBoolean | Converts an object to a Boolean. | Value (object) | A Boolean representation of the value. |
+| ToByte | Converts an object to a byte. | Value (object) | A byte representation of the value. |
+| ToChar | Converts an object to a char. | Value (object) | A char representation of the value. |
+| ToDateTime | Converts an object to a DateTime. | Value (object) | A DateTime representation of the value. |
+| ToDecimal | Converts an object to a decimal. | Value (object) | A decimal representation of the value. |
+| ToDouble | Converts an object to a double. | Value (object) | A double representation of the value. |
+| ToInt16 | Converts a double to an equivalent 16-bit signed integer. | Number (double) | A 16-bit signed integer. |
+| ToInt32 | Converts a double to an equivalent 32-bit signed integer. | Number (double) | A 32-bit signed integer. |
+| ToInt64 | Converts a double to an equivalent 64-bit signed integer. | Number (double) | A 64-bit signed integer. |
+| ToSingle | Converts an object to a single. | Value (object) | A single representation of the value. |
+| ToString | Converts an object to a string. | Value (object) | A string representation of the value. |
 | ToUpper | Converts a string to upper case. | Text (string) | The converted string. |
 | ToLower | Converts a string to lower case. | Text (string) | The converted string. |
 | ToTitleCase | Converts a string to title case. | Text (string) | The converted string. |

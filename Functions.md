@@ -40,8 +40,6 @@ The table below lists all of the core functions in Nettle.
 | SmallestNumber | Gets the smallest number of a sequence. | _Array_ (double) | The smallest number found. |
 | Subtract | Subtracts two numbers from each other. | NumberOne (double), NumberTwo (double) | The sum of the two numbers. |
 | Sum | Computes the sum of a sequence of numeric values. | _Array_ (double) | The sum of the numbers. |
-
-
 | FromBase64String | Converts a base-64 encoded string to a byte array. | Data (string) | A byte array. |
 | ToBase64 | Converts a byte array to a base-64 string. | Data (byte[]) | A base-64 encoded string. |
 | ToBoolean | Converts an object to a Boolean. | Value (object) | A Boolean representation of the value. |

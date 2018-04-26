@@ -25,6 +25,14 @@ The table below lists all of the core functions in Nettle.
 | FormatDate | Formats a date and time. | Date (DateTime), Format (string) | A string that contains the formatted date. |
 | FormatString | Converts the value of objects to strings based on the formats specified and inserts them into another string. | Format (string), _Array_ (object) | A copy of format in which the format items have been replaced by the string representations of the corresponding arguments. |
 | GetDate | Gets the current date and time. | _None_ | A DateTime object. |
+| AddDays | Adds a specific number of days to a date and time. | Date (DateTime), Value (Double) | A DateTime object. |
+| AddHours | Adds a specific number of hours to a date and time. | Date (DateTime), Value (Double) | A DateTime object. |
+| AddMilliseconds | Adds a specific number of milliseconds to a date and time. | Date (DateTime), Value (Double) | A DateTime object. |
+| AddMinutes | Adds a specific number of minutes to a date and time. | Date (DateTime), Value (Double) | A DateTime object. |
+| AddMonths | Adds a specific number of months to a date and time. | Date (DateTime), Value (Double) | A DateTime object. |
+| AddSeconds | Adds a specific number of seconds to a date and time. | Date (DateTime), Value (Double) | A DateTime object. |
+| ConvertTime | Converts the value of a date to a specific time zone. | Date (DateTime), TimeZoneId (String) | A DateTime object. |
+| AddYears | Adds a specific number of years to a date and time. | Date (DateTime), Value (Double) | A DateTime object. |
 | ToLocalTime | Converts the value of a date to local time. | Date (DateTime) | A DateTime object. |
 | HtmlEncode | HTML encodes a string. | Text (string) | The HTML encoded text. |
 | Join | Joins an array of items, using the specified separator between each element. | _Array_ (object) | A string that consists of the elements in value delimited by the separator string. |

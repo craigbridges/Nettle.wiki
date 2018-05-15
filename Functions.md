@@ -66,6 +66,7 @@ The table below lists all of the core functions in Nettle.
 | ToLower | Converts a string to lower case. | Text (string) | The converted string. |
 | ToTitleCase | Converts a string to title case. | Text (string) | The converted string. |
 | Truncate | Truncates a string to the length specified. | Text (string), Length (int) | The truncated text. |
+| IsDefined | Determines if a property has been defined. | Path (string) | True, if the property has been defined; otherwise false. |
 
 ## Data Extension
 The Nettle.Data extension provides the following functions:

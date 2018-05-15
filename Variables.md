@@ -56,6 +56,7 @@ The statement above would declare a key value pair variable with the key "Messag
 Anonymous types provide a convenient way to encapsulate a set of read-only properties into a single object, they are similar to [anonymous types in C#](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/anonymous-types). In Nettle, anonymous types allow for aggregation of properties and variables into a new object with custom property names. This can be useful, for example if you want to render a partial template that expects a different model type which you do not have access to. In this case, a new model could be created using the anonymous types initialiser and passed into the partial.
 
 The syntax for declaring a anonymous type variable is 
+
 {{var model = [_Property1_ = _Value1_, _Property2_ = _Value2_, ...]}}.
 
 For example:

@@ -20,6 +20,7 @@ The main difference between Nettle and Handlebars is that Nettle makes use of fu
 - [Partials](https://github.com/craigbridges/Nettle/wiki/Partials)
 - [Template Flags](https://github.com/craigbridges/Nettle/wiki/Template-Flags)
 - [Extensions](https://github.com/craigbridges/Nettle/wiki/Extensions)
+- [Environment](https://github.com/craigbridges/Nettle/wiki/Environment)
 
 # Quick Start Guide
 The following guide covers the basics of Nettle.

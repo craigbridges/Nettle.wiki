@@ -1,4 +1,4 @@
-The Nettle environment provides information about, and means to manipulate, the current environment. The environment is managed by the static NettleEnvironment class. There available methods are listed below.
+The Nettle environment provides information about, and means to manipulate, the current environment. The environment is managed by the static [NettleEnvironment](https://github.com/craigbridges/Nettle/blob/master/src/Nettle/NettleEnvironment.cs) class. There available methods are listed below.
 
 By default, the environment variables collection contains a list of all variable values found in the [System.Environment](https://docs.microsoft.com/en-us/dotnet/api/system.environment) class using the GetEnvironmentVariables method.
 

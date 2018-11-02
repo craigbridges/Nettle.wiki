@@ -12,8 +12,7 @@ var path = NettleEnvironment.GetEnvironmentVariable
 );
 
 Debug.WriteLine(path);
-
-// Writes C:\Windows
+// Displays C:\Windows
 ```
 
 ### SetEnvironmentVariable
@@ -28,4 +27,16 @@ NettleEnvironment.SetEnvironmentVariable
 ```
 
 ### Environment Functions
-There is a GetEnvironmentVariable [function](https://github.com/craigbridges/Nettle/wiki/Functions) that can be used in templates to retrieve environment variables in Nettle.
+There is a GetEnvironmentVariable [function](https://github.com/craigbridges/Nettle/wiki/Functions) that can be used in templates to retrieve environment variables with Nettle.
+
+Example:
+
+```
+{{@GetEnvironmentVariable("NettleNuGetUrl")}}
+```
+
+Renders:
+
+```
+https://www.nuget.org/packages/Nettle
+```

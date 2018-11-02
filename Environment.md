@@ -12,6 +12,7 @@ var path = NettleEnvironment.GetEnvironmentVariable
 );
 
 Debug.WriteLine(path);
+
 // Displays C:\Windows
 ```
 

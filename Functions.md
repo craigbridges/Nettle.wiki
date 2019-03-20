@@ -169,9 +169,24 @@ public sealed class RemoveAFunction : FunctionBase
             parameterValues
         );
 
-        return text.Replace("a", String.Empty);
+        text = text.Replace("a", String.Empty);
+        text = text.Replace("A", String.Empty);
+
+        return text;
     }
 }
 ```
 
-In reality, this isn't a very useful function, but it demonstrates how easy it is to create a custom function. To register the function above, we could either call the Nettle compilers RegisterFunction method or create a custom resolver that is registered using the static NettleEngine.RegisterResolvers method.
+An example usage of this function could be:
+
+```
+{{@RemoveA("ABC abc")}}
+```
+
+Which would produce the following output:
+
+```
+BC bc
+```
+
+In reality, this isn't very useful, but it demonstrates how easy it is to create a custom function. To register the function above, we could either call the Nettle compilers RegisterFunction method or create a custom resolver that is registered using NettleEngine.RegisterResolvers.
